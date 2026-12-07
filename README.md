@@ -1,16 +1,74 @@
-# React + Vite
+# Traffic Light Challenge
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive traffic light built with **React** and pure **CSS** as part of the *Frontend Development Track – Learn by Practice* series.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[View Live Application](https://your-project-url.pages.dev)
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Three-Light Signal:** Red, yellow, and green lights inside a dark housing, with only one light active at a time.
+- **Status Indicator:** Displays the current traffic state in Arabic (`قف`, `استعد`, `انطلق`).
+- **Manual & Automatic Switching:** Cycles through `Red → Yellow → Green → Red` automatically every 3 seconds, or manually via the **التالي** button (which resets the timer).
+- **Auto-Switch Toggle:** Pause and resume the automatic 3-second cycle at any time.
+- **Side Countdown Badge:** A live countdown timer attached to the side of the signal that matches the active light's color and displays `--` when paused.
+- **Clean Architecture:** Modular component and style separation using only React (`useState`, `useEffect`) and pure CSS variables—no external UI libraries.
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React 19 (Vite)
+- Pure CSS (CSS Variables & Flexbox/Grid)
+- Google Fonts (`Cairo` & `Chakra Petch`)
+
+## Project Structure
+
+```text
+src/
+├── assets/
+│   └── styles/
+│       ├── fonts.css
+│       ├── global.css
+│       └── index.css
+├── component/
+│   ├── light/
+│   │   ├── index.jsx
+│   │   └── styles.css
+│   └── timer-badge/
+│       ├── index.jsx
+│       └── styles.css
+├── pages/
+│   └── traffic-light/
+│       ├── index.jsx
+│       └── styles.css
+├── App.jsx
+└── main.jsx
+```
+
+## Getting Started
+
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/Ibrahimm6/traffic-light-challenge.git](https://github.com/Ibrahimm6/traffic-light-challenge.git)
+   cd traffic-light-challenge
+   ```
+
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+3. Run the development server:
+   ```bash
+   npm run dev
+   ```
+
+## Scripts
+
+- `npm run dev` — Start the local development server
+- `npm run lint` — Run ESLint checks
+- `npm run build` — Build the production bundle
+
+## Author
+
+**Ibrahim Mayhoub** — [GitHub](https://github.com/Ibrahimm6)
