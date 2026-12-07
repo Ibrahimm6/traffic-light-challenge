@@ -1,0 +1,6 @@
+@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800&family=Chakra+Petch:wght@600;700&display=swap");
+
+:root {
+  --font-display: "Chakra Petch", sans-serif;
+  --font-sans: "Cairo", system-ui, sans-serif;
+}

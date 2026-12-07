@@ -1,0 +1,48 @@
+:root {
+  --page-bg: #f5f4f0;
+  --surface: #ffffff;
+  --housing-bg: #1e2024;
+  --housing-border: #2f333a;
+  --socket-bg: #121417;
+  --pole-bg: #2c3037;
+
+  --dark-color: #1f1f1f;
+  --muted-color: #6b6860;
+  --border-color: #d6cfc3;
+  --main-color: #1f1f1f;
+
+  --light-red: #ef4444;
+  --light-red-glow: rgba(239, 68, 68, 0.55);
+  --light-yellow: #f59e0b;
+  --light-yellow-glow: rgba(245, 158, 11, 0.55);
+  --light-green: #22c55e;
+  --light-green-glow: rgba(34, 197, 94, 0.55);
+
+  --radius: 14px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--page-bg);
+  color: var(--dark-color);
+  font-family: var(--font-sans);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 1rem;
+}
+
+#root,
+main {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
